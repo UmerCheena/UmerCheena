@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Muhammad Umar Mahmood 👋
 
-<!--
-**UmerCheena/UmerCheena** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Master's graduate in Data Science with a growing focus on Data Analytics and practical problem solving.
 
-Here are some ideas to get you started:
+I recently completed an Excel-based data analysis project and I am currently building hands-on projects using:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Excel  
+- SQL  
+- Power BI  
+- Python  
+
+My goal is to develop strong analytical skills and deliver clear, data-driven insights for real-world business problems.
+
+## 📫 Connect With Me
+You can contact me here on GitHub or connect with me via LinkedIn ([link available on my profile](https://www.linkedin.com/in/umer-cheena-sp20bcs012)).
+
+---
+
+📊 Aspiring Data Analyst | Continuously Learning & Building
